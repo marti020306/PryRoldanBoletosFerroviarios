@@ -36,6 +36,7 @@
             mtbDias = new MaskedTextBox();
             btnCancelar = new Button();
             btnAceptar = new Button();
+            lblResultados = new Label();
             SuspendLayout();
             // 
             // lblTitulo
@@ -65,7 +66,6 @@
             mtbKm.Name = "mtbKm";
             mtbKm.Size = new Size(125, 27);
             mtbKm.TabIndex = 2;
-            mtbKm.MaskInputRejected += mtbKm_MaskInputRejected;
             // 
             // lblDias
             // 
@@ -84,11 +84,10 @@
             mtbDias.Name = "mtbDias";
             mtbDias.Size = new Size(125, 27);
             mtbDias.TabIndex = 4;
-            mtbDias.MaskInputRejected += mtbDias_MaskInputRejected;
             // 
             // btnCancelar
             // 
-            btnCancelar.Location = new Point(119, 257);
+            btnCancelar.Location = new Point(154, 220);
             btnCancelar.Name = "btnCancelar";
             btnCancelar.Size = new Size(94, 29);
             btnCancelar.TabIndex = 5;
@@ -98,7 +97,7 @@
             // 
             // btnAceptar
             // 
-            btnAceptar.Location = new Point(219, 257);
+            btnAceptar.Location = new Point(254, 220);
             btnAceptar.Name = "btnAceptar";
             btnAceptar.Size = new Size(94, 29);
             btnAceptar.TabIndex = 6;
@@ -106,11 +105,20 @@
             btnAceptar.UseVisualStyleBackColor = true;
             btnAceptar.Click += btnAceptar_Click;
             // 
+            // lblResultados
+            // 
+            lblResultados.AutoSize = true;
+            lblResultados.Location = new Point(15, 291);
+            lblResultados.Name = "lblResultados";
+            lblResultados.Size = new Size(0, 20);
+            lblResultados.TabIndex = 7;
+            // 
             // frmBoletoFerroviarios
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(410, 373);
+            Controls.Add(lblResultados);
             Controls.Add(btnAceptar);
             Controls.Add(btnCancelar);
             Controls.Add(mtbDias);
@@ -135,5 +143,6 @@
         private MaskedTextBox mtbDias;
         private Button btnCancelar;
         private Button btnAceptar;
+        private Label lblResultados;
     }
 }
